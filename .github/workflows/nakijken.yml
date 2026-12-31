@@ -1,0 +1,35 @@
+# Kijkt bij elke push na of het spel dit pakket aanneemt: lijst, controlegetallen, code, licentie en bronnen.
+name: Pakket nakijken
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  nakijken:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: pakket
+      # alleen het gereedschap van de engine, niet de steden
+      - uses: actions/checkout@v4
+        with:
+          repository: jwhengeveld/openworld-engine
+          path: engine
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /tools/
+            /docs/schema/
+            /game/engine/
+            /game/spellen/
+            /game/steden/steden.json
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node engine/tools/compileer.mjs nakijken pakket

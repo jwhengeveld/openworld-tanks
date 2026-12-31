@@ -1,0 +1,70 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jwhengeveld/openworld-engine/main/docs/schema/pack-2.schema.json",
+  "formaat": 2,
+  "soort": "spel",
+  "id": "tanks",
+  "naam": "Tanks",
+  "beschrijving": "Met een tank vol verf door je eigen stad: blauw tegen oranje, een plein veroveren of golven overleven. Drie tanks, computerploegen en verf op alles wat je raakt.",
+  "versie": "1.0.0",
+  "engineMin": "2.7.0",
+  "maker": {
+    "naam": "jwhengeveld"
+  },
+  "contact": "https://github.com/jwhengeveld/openworld-tanks/issues",
+  "repository": "https://github.com/jwhengeveld/openworld-tanks",
+  "licentie": {
+    "code": "MIT",
+    "beelden": "CC-BY-4.0",
+    "teksten": "CC-BY-4.0"
+  },
+  "bronvermelding": [
+    "Kogelbaan, pantser en rijden op rupsen (map bron): naar Claude of Tanks van Kevin B. Liu, MIT, https://github.com/Kevin-Liu-01/Claude-of-Tanks",
+    "Tankmodel (modellen/tank.json): Tank van Quaternius, CC0, https://poly.pizza/m/FA5daiyZQq, in delen geknipt en op maat gebracht"
+  ],
+  "talen": [
+    "nl",
+    "en"
+  ],
+  "leeftijd": {
+    "min": 0
+  },
+  "afhankelijk": [],
+  "spellen": [
+    {
+      "id": "tanks",
+      "naam": "Tanks",
+      "desc": "Ploeg tegen ploeg met verfkogels in je eigen stad.",
+      "ingang": "spellen/tanks/spel.js",
+      "css": "spellen/tanks/spel.css",
+      "beeld": "spellen/tanks/tegel.webp",
+      "nodig": {}
+    }
+  ],
+  "beelden": {
+    "tegel": "spellen/tanks/tegel.webp"
+  },
+  "teksten": {
+    "nl": "teksten/nl.json",
+    "en": "teksten/en.json"
+  },
+  "aantalBestanden": 16,
+  "totaalBytes": 280092,
+  "bestanden": [
+    { "pad": "bron/LICENTIE-claude-of-tanks.txt", "grootte": 1069, "hash": "ad38336f386eb3abf6158566651d06706f135cf4d2706b7f46c60e7b812418ae" },
+    { "pad": "bron/ballistiek.js", "grootte": 3007, "hash": "32e19c89af69b0b3163bd39af6921914faa38c16b0f74097b03bff3079cd1397" },
+    { "pad": "bron/pantser.js", "grootte": 1892, "hash": "15c8bc9bbd7c9c0ac86e5c31a54736022147ab5421c81996ec77bb3fe9d5616e" },
+    { "pad": "bron/rijden.js", "grootte": 4239, "hash": "5a30d6d103f136354d3c9383b676a53212e179f72ccdac032906c901f8adf10e" },
+    { "pad": "modellen/tank.json", "grootte": 189519, "hash": "d194cc0ae99be9fd6062cd7a649becfb5ccca3d228cfcfbc022685e0f3ab9e4f" },
+    { "pad": "spellen/tanks/bot.js", "grootte": 4981, "hash": "19b2f67ad13133b7658fb3f1a4fd94a1da1115b6c9fcd7305920a172a7c428ea" },
+    { "pad": "spellen/tanks/model.js", "grootte": 14098, "hash": "f955b5c580a55739dbac4e47a9ed94d3b4e99f1ffc3eb594addf0b0bf89a90a5" },
+    { "pad": "spellen/tanks/scherm.js", "grootte": 7647, "hash": "384e6747d33b6dbfdb7985e9fcf5643227cffc3ee357260c864f749684f1756b" },
+    { "pad": "spellen/tanks/soorten.js", "grootte": 2877, "hash": "baedcc83ae107d8e4c2fa82f8b3f5176ff42c37b74f6abf15205b94c49ce05ea" },
+    { "pad": "spellen/tanks/spel.css", "grootte": 4886, "hash": "26c78fe9518f277df6215af22968970a01443b3c2b76ea1b3e9f1339e71c69c6" },
+    { "pad": "spellen/tanks/spel.js", "grootte": 2638, "hash": "682745b6bca642c95188d110b3facd5adeacf3b0b1453dfbde67ee5a1e3ed0c5" },
+    { "pad": "spellen/tanks/strijd.js", "grootte": 23113, "hash": "ff25a60d073ff5b9d4a3089175a8966ff3db715e64d1270d1187354df8596b67" },
+    { "pad": "spellen/tanks/tank.js", "grootte": 10798, "hash": "a610bfa2c67da2153f35baec48dac6e2a83eaefa2b108575d17be7bd16156150" },
+    { "pad": "spellen/tanks/tegel.webp", "grootte": 4820, "hash": "df9edb2252188417dafd9e8b2dd00c9f201689893ba404963ad54f515c7a985f" },
+    { "pad": "teksten/en.json", "grootte": 2228, "hash": "45782c9132cc2a07b2c08401fb0558b889e21febb7648a441223adf3f5c770e4" },
+    { "pad": "teksten/nl.json", "grootte": 2280, "hash": "a3dcbffb1bff455235fd9f830f076c76a6f06d389492dcddb546f49b885838a6" }
+  ]
+}
